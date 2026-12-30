@@ -1,6 +1,6 @@
-# Ferns & Scales: terms of use
+# Ferns & Scales: Terms of Use
 
-[Español](terminos.md) · [Privacy policy](privacy.md)
+[Español](terminos.md) · [Privacy Policy](privacy.md)
 
 *Last updated: December 30, 2026*
 
