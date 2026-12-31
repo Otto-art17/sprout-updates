@@ -8,7 +8,7 @@ Ferns & Scales es una aplicación de mascota de escritorio para Windows, creada 
 
 ## Lo que se queda en tu computadora
 
-- **Tu configuración y tu jardín.** Esto incluye el nombre de tu mascota, tu ciudad, los días especiales que agregues (como cumpleaños), las sesiones de concentración y las conchas.
+- **Tu configuración y tu jardín.** Esto incluye el nombre de tu mascota, tu ciudad, los días especiales que agregues (como cumpleaños), las sesiones de concentración y las caracolas.
 - **Los enlaces de tu calendario y tu clave de licencia.** Sprout le pide a Windows que los cifre para tu cuenta de Windows. Si Windows no puede cifrarlos, no se guardan.
 - **Una nota de que tu clave se usó aquí.** Es un código revuelto que se crea a partir de tu clave y del identificador de Windows de tu computadora (o del nombre de la computadora, si no tiene identificador). No se puede leer ninguno de los dos a partir de ese código, y nunca se envía a ningún lugar. Te permite volver a usar tu clave en la misma computadora después de reinstalar Sprout.
 - **Los eventos de tu calendario.** Sprout lee el archivo del calendario, elige los eventos de hoy y usa sus títulos, sus horas, el número de invitados y si son llamadas en línea. Los mantiene en la memoria mientras está abierto y no los guarda.
@@ -33,7 +33,7 @@ Políticas de privacidad: [GitHub](https://docs.github.com/en/site-policy/privac
 
 ## El enlace de tu calendario
 
-Cualquier persona que tenga el enlace privado de tu calendario puede leer ese calendario, así que no lo compartas. Sprout solo lee el calendario y no puede cambiarlo. Puedes quitar el enlace en la configuración de Sprout con el botón **Disconnect** (Desconectar). Para que un enlace viejo deje de funcionar en todas partes, restablécelo en Google Calendar o deja de publicarlo en Outlook.
+Cualquier persona que tenga el enlace privado de tu calendario puede leer ese calendario, así que no lo compartas. Sprout solo lee el calendario y no puede cambiarlo. Puedes quitar el enlace en la configuración de Sprout con el botón **Desconectar** (“Disconnect” si usas la app en inglés). Para que un enlace viejo deje de funcionar en todas partes, restablécelo en Google Calendar o deja de publicarlo en Outlook.
 
 ## Lo que recibo cuando descargas, compras o me escribes
 
@@ -43,7 +43,7 @@ Uso estos datos para entregarte Sprout, responderte, gestionar reembolsos y llev
 
 ## Cómo borrar tus datos
 
-- **En tu computadora:** desinstala Sprout y escribe Y (sí) cuando pregunte si también quieres borrar su carpeta. También puedes borrarla por tu cuenta: `%APPDATA%\Sprout`. Contiene tu configuración, tu jardín, tu clave y los enlaces de tu calendario. La nota de que tu clave se usó se queda, para que puedas reinstalar. También puedes borrarla, en `%LOCALAPPDATA%\Sprout\unlocked.json`, pero entonces necesitarás mi ayuda para volver a usar tu clave.
+- **En tu computadora:** desinstala Sprout y escribe S (o Y si te pregunta en inglés) cuando pregunte si también quieres borrar su carpeta. También puedes borrarla por tu cuenta: `%APPDATA%\Sprout`. Contiene tu configuración, tu jardín, tu clave y los enlaces de tu calendario. La nota de que tu clave se usó se queda, para que puedas reinstalar. También puedes borrarla, en `%LOCALAPPDATA%\Sprout\unlocked.json`, pero entonces necesitarás mi ayuda para volver a usar tu clave.
 - **Datos de pedidos y correos:** escribe a fernsnscalesapp@yahoo.com para ver, corregir o borrar lo que tengo sobre ti. Es posible que la ley me obligue a conservar algunos registros de ventas. Según donde vivas, también puedes tener derecho a oponerte, a recibir una copia o a presentar una queja ante tu autoridad de protección de datos.
 
 ## Menores de edad
